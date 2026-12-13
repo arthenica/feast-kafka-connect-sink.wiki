@@ -1,0 +1,16 @@
+[Home](https://github.com/arthenica/feast-kafka-connect-sink/wiki)
+  -  [Installation](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Installation)
+  -  Configuration
+     - [Architecture](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Architecture)
+     - [Configuration](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Configuration)
+     - [Dead-letter queue](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Dead-letter-queue)
+     - [Delivery and retries](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Delivery-and-retries)
+     - [Event format](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Event-format)
+     - [Schema Registry](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Schema-Registry)
+  -  Running
+     - [Monitoring](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Monitoring)
+     - [Troubleshooting](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Troubleshooting)
+  -  Testing
+     - [Examples](https://github.com/arthenica/feast-kafka-connect-sink-examples)
+     - [Local demo](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Local-demo)
+     - [Testing](https://github.com/arthenica/feast-kafka-connect-sink/wiki/Testing)
